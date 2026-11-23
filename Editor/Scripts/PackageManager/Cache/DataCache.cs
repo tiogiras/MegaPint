@@ -18,7 +18,8 @@ internal static class DataCache
         {PackageKey.BATesting, PackageDataBaTesting.Get()},
         {PackageKey.PlayModeStartScene, PackageDataPlayModeStartScene.Get()},
         {PackageKey.Screenshot, PackageDataScreenshot.Get()},
-        {PackageKey.NotePad, PackageDataNotePad.Get()}
+        {PackageKey.NotePad, PackageDataNotePad.Get()},
+        {PackageKey.Logging, PackageDataLogging.Get()}
     };
 
     /// <summary> Development branch of the base package </summary>
