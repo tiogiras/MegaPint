@@ -2,15 +2,15 @@
     "name": "tiogiras.megapint.editor",
     "rootNamespace": "MegaPint",
     "references": [
-        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "Unity.RenderPipelines.Universal.Runtime",
         "GUID:457756d89b35d2941b3e7b37b4ece6f1",
-        "GUID:0e40976153628db4fbfccfcc6ab8f1bf",
-        "GUID:8fb2808ce2fab7240955081b2f299435",
-        "GUID:1e8946af7cfd66044950d25c19bdd467",
-        "GUID:da050352681ee8f4b837d0cdab682872",
-        "GUID:b048c4431fac05e4891c2770ac488caa",
-        "GUID:3a4a6be2217dce048a7b54675eeac4be",
-        "GUID:0b594419128164e4a81fff09c976f48a"
+        "tiogiras.megapint.validators.runtime",
+        "tiogiras.megapint.alphabutton.runtime",
+        "tiogiras.megapint.alphabutton-v1.runtime",
+        "tiogiras.megapint.screenshot.runtime",
+        "tiogiras.megapint.validators.runtime.serializereferencedropdown.editor",
+        "tiogiras.megapint.batesting.runtime",
+        "tiogiras.megapint.logging.runtime"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
