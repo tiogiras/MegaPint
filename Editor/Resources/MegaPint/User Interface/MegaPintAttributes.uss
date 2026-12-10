@@ -118,6 +118,18 @@
     -unity-background-image-tint-color: var(--identity-color);
 }
 
+.mp_image-tint--primary {
+    -unity-background-image-tint-color: var(--background-primary-color);
+}
+
+.mp_image-tint--secondary {
+    -unity-background-image-tint-color: var(--background-secondary-color);
+}
+
+.mp_image-tint--tertiary {
+    -unity-background-image-tint-color: var(--background-tertiary-color);
+}
+
 .mp_image-tint--text-secondary {
     -unity-background-image-tint-color: var(--text-secondary-color);
 }
